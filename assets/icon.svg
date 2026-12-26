@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DiskPulse icon">
+<rect x="3" y="3" width="122" height="122" rx="28" fill="#13212c" stroke="#334858" stroke-width="3"/>
+<g stroke-linecap="round" stroke-width="9" fill="none">
+<path d="M38 31h69M38 64h69M38 97h69" stroke="#334858"/>
+<path d="M38 31h49" stroke="#68ebc6"/><path d="M38 64h29" stroke="#8bbfff"/><path d="M38 97h19" stroke="#ffca8b"/>
+</g>
+<g fill="#68ebc6"><rect x="17" y="25" width="12" height="12" rx="3"/></g>
+<rect x="17" y="58" width="12" height="12" rx="3" fill="#8bbfff"/>
+<rect x="17" y="91" width="12" height="12" rx="3" fill="#ffca8b"/>
+</svg>

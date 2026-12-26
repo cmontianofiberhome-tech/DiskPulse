@@ -1,0 +1,19 @@
+DiskPulse 0.5.5 — independent Windows 11 x64 taskbar storage monitor
+
+RUN
+Extract the files and double-click DiskPulse.exe. No installer/admin account is needed.
+Click the taskbar meter or its notification-area icon for settings and history.
+Right-click and select Quit DiskPulse when done; clicking away closes only the flyout.
+
+NORMAL DATA: %LOCALAPPDATA%\DiskPulse-StorageMonitor\state.xml
+APP-LOCAL DATA: run DiskPulse.exe --portable (creates DiskPulse-data beside the EXE).
+Exit command: DiskPulse.exe --quit
+Remove the extracted files manually after quitting; optionally remove the app's own data folder.
+
+The release is unsigned. Compare the executable SHA256 with SHA256SUMS.txt and follow Windows/workplace security guidance.
+All monitoring is local; folder scanning is opt-in and read-only, with no uploads, deletion, or automatic startup.
+
+Project: https://github.com/cmontianofiberhome-tech/DiskPulse
+Website: https://cmontianofiberhome-tech.github.io/DiskPulse/
+
+Independent of and not affiliated with Flexense or its DiskPulse product.

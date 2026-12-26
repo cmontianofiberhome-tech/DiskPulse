@@ -1,0 +1,17 @@
+# Local build/test outputs and any user state.
+dist/
+artifacts/
+qa/
+TestRuns/
+TrialProfile/
+DiskPulse-data/
+**/state.xml
+**/state.xml.*
+**/startup-error.txt
+**/taskbar-status.txt
+*.user
+*.suo
+*.pdb
+.vs/
+*.zip
+*.exe

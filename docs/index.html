@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiskPulse | Windows 11 Taskbar Storage Monitor</title>
+  <meta name="description" content="See free disk space on your Windows 11 taskbar. Monitor one to four drives, capacity history, and optional folder growth with DiskPulse, a free local storage widget.">
+  <meta name="theme-color" content="#0b1119">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DiskPulse — Storage at a glance">
+  <meta property="og:description" content="A private, portable taskbar storage monitor for Windows 11 x64.">
+  <meta property="og:url" content="https://cmontianofiberhome-tech.github.io/DiskPulse/">
+  <meta property="og:image" content="https://cmontianofiberhome-tech.github.io/DiskPulse/images/taskbar.png">
+  <meta property="og:image:alt" content="Illustrative one through four drive taskbar layouts">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="images/icon.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><img src="images/icon.svg" alt="" width="35" height="35">DiskPulse</a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a>
+      <a class="repo-link" href="https://github.com/cmontianofiberhome-tech/DiskPulse">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap" id="top" aria-labelledby="title">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="status-dot"></span> WINDOWS 11 · x64 · PORTABLE</div>
+      <h1 id="title">Know your storage.<br><span>At a glance.</span></h1>
+      <p class="lead">Free space, right on your taskbar. See one to four drives, track changes over time, and catch growing folders without leaving your workflow.</p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/cmontianofiberhome-tech/DiskPulse/releases/latest/download/DiskPulse.exe"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download EXE</a>
+        <a class="secondary" href="https://github.com/cmontianofiberhome-tech/DiskPulse/releases/latest/download/DiskPulse-win-x64.zip">Portable ZIP</a>
+      </div>
+      <p class="micro">Free · No installer · No account · Local data only.</p>
+      <p class="micro"><a href="https://github.com/cmontianofiberhome-tech/DiskPulse/releases/latest">Release v0.5.5</a> · <a href="https://github.com/cmontianofiberhome-tech/DiskPulse/releases/latest/download/SHA256SUMS.txt">SHA-256 checksums</a> · Unsigned preview</p>
+    </div>
+    <div class="hero-visual" aria-label="Interactive taskbar layout preview">
+      <figure class="dashboard-wrap"><img src="images/dashboard.png" alt="Illustrative DiskPulse dashboard with four colored drive cards and a percent-free history chart" width="470" height="610"><figcaption>Illustrative dashboard · sample data</figcaption></figure>
+      <div class="widget-demo">
+        <div class="demo-title"><span>YOUR TASKBAR</span><span class="mini-dot">LIVE PREVIEW</span></div>
+        <div class="meter-stage"><img id="meter-image" src="images/meter-2.png" width="134" height="40" alt="Illustrative two-drive stacked taskbar layout"></div>
+        <div class="layout-options" role="group" aria-label="Number of drives">
+          <button type="button" data-layout="1" aria-pressed="false">1</button>
+          <button type="button" data-layout="2" aria-pressed="true">2</button>
+          <button type="button" data-layout="3" aria-pressed="false">3</button>
+          <button type="button" data-layout="4" aria-pressed="false">4</button>
+        </div>
+        <p class="demo-caption" id="meter-description" aria-live="polite">Two drives · one compact column</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap feature-section" id="features" aria-labelledby="features-heading">
+    <div class="section-intro"><span class="eyebrow">BUILT FOR DAILY WORK</span><h2 id="features-heading">Less guessing. More room.</h2><p>One lightweight widget that gives you the useful storage numbers without a background service.</p></div>
+    <div class="features">
+      <article><div class="feature-icon">↘</div><h3>Every drive in view</h3><p>Select up to four fixed drives for the taskbar. Open the flyout to compare all ready drives and their free space.</p></article>
+      <article><div class="feature-icon blue">∿</div><h3>See what changed</h3><p>Compare 24-hour, 7-day and 30-day trends. History builds locally while the app runs; there is no invented backfill.</p></article>
+      <article><div class="feature-icon amber">▤</div><h3>Track growing folders</h3><p>Choose folders to watch, scan logical sizes and compare completed readings. No whole-drive scan by default.</p></article>
+      <article><div class="feature-icon">✛</div><h3>Make it yours</h3><p>Adjust font, rounded bar length and thickness, row spacing, and background transparency with a live preview.</p></article>
+      <article><div class="feature-icon blue">◉</div><h3>Alerts before space runs low</h3><p>Set your preferred low-space and folder-growth thresholds. Notifications stay on your device.</p></article>
+      <article><div class="feature-icon amber">⌂</div><h3>Private by design</h3><p>Nothing uploads. It only moves its own taskbar window, never changes Explorer settings, and never deletes your files.</p></article>
+    </div>
+  </section>
+  <section class="wrap showcase" aria-labelledby="appearance-heading">
+    <div><span class="eyebrow">YOUR DISPLAY, YOUR RULES</span><h2 id="appearance-heading">Looks right next to your clock.</h2><p>Start with a compact stacked layout. Choose your drives and tune the typography, background, and progress rails. If the taskbar doesn't have a verified free gap, DiskPulse stays in the notification area.</p><figure class="layouts"><img src="images/taskbar.png" alt="Illustrative one-, two-, three- and four-drive taskbar layouts" loading="lazy"><figcaption>All layouts use sample data.</figcaption></figure></div>
+    <figure class="appearance"><img src="images/appearance.png" alt="Illustrative widget appearance settings with sliders and four-drive meter preview" width="435" height="535" loading="lazy"><figcaption>Preview before applying.</figcaption></figure>
+  </section>
+  <section class="wrap setup" id="setup" aria-labelledby="setup-heading">
+    <div class="section-intro"><span class="eyebrow">THREE SIMPLE STEPS</span><h2 id="setup-heading">Set up DiskPulse</h2><p>Windows 11 x64 with the inbox .NET Framework desktop runtime. No installation required.</p></div>
+    <ol class="steps"><li><span class="step-number">01</span><div><h3>Download</h3><p>Get the executable or portable ZIP from the official GitHub release. Verify the checksum if needed.</p></div></li><li><span class="step-number">02</span><div><h3>Open</h3><p>Double-click DiskPulse.exe. Look beside the clock or in Show hidden icons.</p></div></li><li><span class="step-number">03</span><div><h3>Choose your drives</h3><p>Open Taskbar drives and Appearance. Watch folders only if you want to track their growth.</p></div></li></ol>
+    <div class="notice"><h3>A note about Windows security</h3><p>This release is unsigned. Verify the official source and checksum and follow your normal Windows or workplace security policy. The app requests no administrator privileges.</p></div>
+  </section>
+  <section class="wrap faq" id="faq" aria-labelledby="faq-heading">
+    <div class="section-intro"><span class="eyebrow">GOOD TO KNOW</span><h2 id="faq-heading">Common questions</h2></div>
+    <details><summary>Why is the widget not visible inside my taskbar?</summary><p>DiskPulse uses Explorer's actual button geometry to locate an unused gap. If insufficient space is confirmed, it appears only in the notification area so it does not cover your other widgets or apps.</p></details>
+    <details><summary>Does DiskPulse send or delete any of my files?</summary><p>No. Drive readings and optional watched folder metadata stay on your PC. It doesn't upload, clean up, install a service, or register at Windows startup.</p></details>
+    <details><summary>How accurate are the numbers?</summary><p>Free drive capacity comes from Windows. Watched folders use logical file lengths, which are not always the same as allocated space. Symbolic links, junctions and other reparse points are excluded; incomplete scans are labeled and don't overwrite complete growth baselines.</p></details>
+    <details><summary>How do I quit or remove it?</summary><p>Right-click the taskbar meter or tray icon and choose Quit DiskPulse. Close only the app's own executable/extracted folder when finished; optionally remove its local data folder if you no longer need your settings and history.</p></details>
+    <details><summary>Can I keep the app data beside the executable?</summary><p>Yes. Run <code>DiskPulse.exe --portable</code> to use its own DiskPulse-data directory beside the executable, instead of the default local app-data folder.</p></details>
+    <details><summary>Is this affiliated with another DiskPulse product?</summary><p>No. This independently developed Windows 11 taskbar free-space monitor is not affiliated with, endorsed by, or the same as Flexense DiskPulse.</p></details>
+  </section>
+  <section class="wrap siblings"><div><span class="eyebrow">MORE WINDOWS WIDGETS</span><h2>Part of a small utility collection.</h2></div><div><a href="https://cmontianofiberhome-tech.github.io/NetBar/">NetBar ↗<small>Network speed and traffic</small></a><a href="https://cmontianofiberhome-tech.github.io/QuotaPulse/">QuotaPulse ↗<small>Codex quota monitoring</small></a></div></section>
+</main>
+<footer class="wrap"><span>DiskPulse v0.5.5 by cmontianofiberhome-tech</span><a href="https://github.com/cmontianofiberhome-tech/DiskPulse">Source &amp; releases ↗</a><small>Independent of Flexense. Screenshots are illustrative.</small></footer>
+</body>
+</html>
