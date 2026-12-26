@@ -2,6 +2,8 @@
 
 ## v0.5.5 — first public release
 
+Released under the MIT License.
+
 - Native Windows 11 taskbar storage meter for one to four fixed drives; safe notification-area fallback when there is no verified free taskbar gap.
 - Compact anchored flyout with all-drive cards, history charts, and optional bounded watched-folder scans.
 - Rounded controls, custom scrolling, appearance live preview, dynamically wrapped preferences and reliable outside-click handling. Physical dropdown selection, taskbar toggle and Esc were checked on the target Windows 11 system.

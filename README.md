@@ -62,6 +62,6 @@ DiskPulse follows the visual and own-window taskbar approach of the same author'
 
 This is the first public test release, **v0.5.5**. [Release notes](CHANGELOG.md).
 
-## Source availability
+## License
 
-The source is public for inspection. No additional license grant is provided at this time. DiskPulse is free to download and use; other projects retain their own licensing terms.
+DiskPulse is released under the [MIT License](LICENSE). The other projects retain their own licensing terms.

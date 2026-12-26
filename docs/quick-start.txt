@@ -17,3 +17,5 @@ Project: https://github.com/cmontianofiberhome-tech/DiskPulse
 Website: https://cmontianofiberhome-tech.github.io/DiskPulse/
 
 Independent of and not affiliated with Flexense or its DiskPulse product.
+
+MIT License: see LICENSE in this bundle or https://github.com/cmontianofiberhome-tech/DiskPulse/blob/main/LICENSE.
